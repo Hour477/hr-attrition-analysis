@@ -99,8 +99,6 @@ hr-attrition-analysis/
 
 **1. Who is Leaving?** Overall attrition, attrition by job role and tenure, and each role's share of leavers.
 
-![Dashboard - Who Leaving](dashboard/page2_Who_Leaving.png)
-
 **2. Who is Leaving Early?** Employees with 2 years of service or less, by overtime, age group and business travel.
 
 ![Dashboard - Early Leavers](dashboard/page2_early_leavers.png)
