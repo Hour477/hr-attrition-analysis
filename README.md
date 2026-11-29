@@ -107,6 +107,4 @@ hr-attrition-analysis/
 
 ![Dashboard - Signals](dashboard/page3_signals.png)
 
----
 
-**Author:** Hour Aljubayri, Data Analyst
